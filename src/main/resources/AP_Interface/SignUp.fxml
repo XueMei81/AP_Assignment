@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="556.0" prefWidth="915.0" styleClass="anchorpaneLogin" stylesheets="@styles.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.SignUpController">
+     <Pane prefHeight="50.0" prefWidth="915.0" style="-fx-background-color: black;" />
+     <Pane layoutY="527.0" prefHeight="40.0" prefWidth="915.0" style="-fx-background-color: black;" />
+     <Rectangle arcHeight="30.0" arcWidth="30.0" fill="#f2ff7f" height="421.0" layoutX="70.0" layoutY="94.0" stroke="BLACK" strokeLineCap="ROUND" strokeLineJoin="ROUND" strokeType="INSIDE" strokeWidth="0.0" width="456.0" />
+     <Label layoutX="116.0" layoutY="159.0" text="Sign Up">
+          <font>
+               <Font name="Inter Semi Bold" size="29.0" />
+          </font>
+     </Label>
+     <Label layoutX="117.0" layoutY="204.0" text="Excited to have you onboard! Let’s get started.">
+          <font>
+               <Font name="Inter Regular" size="12.0" />
+          </font>
+     </Label>
+     <TextField fx:id="emailField" layoutX="164.0" layoutY="280.0" prefHeight="40.0" prefWidth="270.0" promptText="Email" styleClass="LoginText" stylesheets="@styles.css">
+          <font>
+               <Font name="Inter Regular" size="12.0" />
+          </font>
+     </TextField>
+     <Circle fill="WHITE" layoutX="135.0" layoutY="300.0" radius="20.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+     <ImageView fitHeight="25.0" fitWidth="25.0" layoutX="123.0" layoutY="288.0" pickOnBounds="true" preserveRatio="true">
+          <image>
+               <Image url="@email.png" />
+          </image>
+     </ImageView>
+     <PasswordField fx:id="passwordField" layoutX="164.0" layoutY="333.0" prefHeight="40.0" prefWidth="270.0" promptText="Password" styleClass="LoginText" stylesheets="@styles.css" />
+     <Circle fill="WHITE" layoutX="135.0" layoutY="353.0" radius="20.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+     <ImageView fitHeight="25.0" fitWidth="40.0" layoutX="123.0" layoutY="341.0" pickOnBounds="true" preserveRatio="true">
+          <image>
+               <Image url="@key.png" />
+          </image>
+     </ImageView>
+     <Circle fill="#f6f8fb" layoutX="104.0" layoutY="130.0" radius="20.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+     <ImageView fx:id="BackToLogin" fitHeight="25.0" fitWidth="33.0" layoutX="92.0" layoutY="117.0" onMouseClicked="#BackToLoginPage" pickOnBounds="true" preserveRatio="true">
+          <image>
+               <Image url="@arrow.png" />
+          </image>
+     </ImageView>
+     <Label layoutX="340.0" layoutY="108.0" text="Already member?" />
+     <Hyperlink fx:id="toLogin" layoutX="435.0" layoutY="105.0" onAction="#GoToLogin" text="Sign in" />
+     <Button fx:id="SignUpBtn" layoutX="371.0" layoutY="457.0" mnemonicParsing="false" onAction="#onClickSignUpBtn" prefHeight="35.0" prefWidth="127.0" styleClass="LoginBtn" stylesheets="@styles.css" text="Sign Up" AnchorPane.leftAnchor="371.0">
+          <opaqueInsets>
+               <Insets />
+          </opaqueInsets>
+          <padding>
+               <Insets left="30.0" />
+          </padding>
+          <font>
+               <Font name="Inter Regular" size="12.0" />
+          </font>
+     </Button>
+     <Circle fill="#f2ff7f" layoutX="471.0" layoutY="475.0" radius="13.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+     <ImageView fitHeight="17.0" fitWidth="25.0" layoutX="463.0" layoutY="467.0" pickOnBounds="true" preserveRatio="true">
+          <image>
+               <Image url="@next.png" />
+          </image>
+     </ImageView>
+     <TextField fx:id="Username" layoutX="163.0" layoutY="227.0" prefHeight="40.0" prefWidth="270.0" promptText="UserName" styleClass="LoginText" stylesheets="@styles.css">
+          <font>
+               <Font name="Inter Regular" size="12.0" />
+          </font>
+     </TextField>
+     <PasswordField fx:id="ConfirmPasswordField" layoutX="164.0" layoutY="386.0" prefHeight="40.0" prefWidth="270.0" promptText="Re-Type Password" styleClass="LoginText" stylesheets="@styles.css" />
+     <Circle fill="WHITE" layoutX="135.0" layoutY="247.0" radius="20.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+     <Circle fill="WHITE" layoutX="135.0" layoutY="406.0" radius="20.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+     <ImageView fitHeight="25.0" fitWidth="40.0" layoutX="123.0" layoutY="235.0" pickOnBounds="true" preserveRatio="true">
+          <image>
+               <Image url="@user.png" />
+          </image>
+     </ImageView>
+     <ImageView fitHeight="25.0" fitWidth="40.0" layoutX="123.0" layoutY="394.0" pickOnBounds="true" preserveRatio="true">
+          <image>
+               <Image url="@key.png" />
+          </image>
+     </ImageView>
+   <Label fx:id="PasswordPrompt" layoutX="164.0" layoutY="426.0" text="Both password not match. Please try again." textFill="RED" visible="false">
+      <font>
+         <Font name="Inter Regular" size="10.0" />
+      </font>
+   </Label>
+   <Label fx:id="EmailPrompt" layoutX="164.0" layoutY="320.0" text="Email already registered. Please log in." textFill="RED" visible="false">
+      <font>
+         <Font name="Inter Regular" size="10.0" />
+      </font>
+   </Label>
+    <Label fx:id="EmptyFieldPrompt" layoutX="111.0" layoutY="469.0" text="Please complete the form." textFill="RED" visible="false">
+        <font>
+            <Font name="Inter Regular" size="10.0" />
+        </font>
+    </Label>
+    <Rectangle fx:id="Mask" arcHeight="5.0" arcWidth="5.0" fill="#dfe2e58e" height="480.0" layoutX="-14.0" layoutY="49.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="929.0" />
+   <Rectangle fx:id="SuccessfulBox" arcHeight="30.0" arcWidth="30.0" fill="LIGHTGREEN" height="214.0" layoutX="202.0" layoutY="193.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="467.0" />
+   <Label fx:id="SuccessfulLabel1" layoutX="299.0" layoutY="271.0" text="Account successfully registered." textFill="WHITE" visible="false">
+      <font>
+         <Font name="Inter Semi Bold" size="19.0" />
+      </font>
+   </Label>
+   <Label fx:id="SuccessfulLabel2" layoutX="238.0" layoutY="306.0" text="Please login your account at the login page" textFill="WHITE" visible="false">
+      <font>
+         <Font name="Inter Semi Bold" size="19.0" />
+      </font>
+   </Label>
+   <Button fx:id="SuccessfulButton" layoutX="611.0" layoutY="362.0" mnemonicParsing="false" onAction="#GoToLogin" prefHeight="23.0" prefWidth="45.0" style="-fx-background-color: white;" text="Ok" visible="false">
+      <font>
+         <Font name="Inter Regular" size="12.0" />
+      </font>
+   </Button>
+</AnchorPane>

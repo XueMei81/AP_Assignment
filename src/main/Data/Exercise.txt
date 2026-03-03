@@ -1,0 +1,54 @@
+Running, Minutes, 10
+Walking, Minutes, 4
+Cycling, Minutes, 8
+Swimming, Minutes, 8
+Jumping Jacks, Minutes, 8
+Push-ups, Rep, 0.5
+Sit-ups, Rep, 0.5
+Pull-ups, Rep, 0.7
+Squats, Rep, 0.4
+Lunges, Rep, 0.4
+Plank Hold, Minutes, 4
+Dumbbell Curls, Rep, 0.3
+Jump Squats, Rep, 0.6
+High Knees, Minutes, 9
+Burpees, Minutes, 10
+Yoga, Minutes, 5
+Boxing (shadow), Minutes, 8
+Skipping Rope, Minutes, 12
+Mountain Climbers, Minutes, 10
+Battle Ropes, Minutes, 8
+Leg Raises, Rep, 0.3
+Russian Twists, Rep, 0.4
+Tricep Dips, Rep, 0.4
+Crunches, Rep, 0.5
+Flutter Kicks, Rep, 0.4
+Bicycle Crunches, Rep, 0.5
+Side Planks, Minutes, 3
+Burpee Jumps, Rep, 0.8
+Kettlebell Swings, Rep, 0.7
+Mountain Climber Crosses, Rep, 0.6
+Deadlifts, Rep, 0.8
+Leg Press, Rep, 1.2
+Rowing Machine, Minutes, 6
+Zumba, Minutes, 7
+Treadmill Walking, Minutes, 5
+Box Jumps, Rep, 0.6
+Knee Push-ups, Rep, 0.4
+Lateral Raises, Rep, 0.3
+Front Raises, Rep, 0.3
+Mountain Climbers (Slow), Minutes, 5
+Jump Lunges, Rep, 0.5
+Reverse Crunches, Rep, 0.4
+Barbell Squats, Rep, 0.7
+Pull-up Assisted, Rep, 0.6
+Hammer Curls, Rep, 0.4
+Leg Extensions, Rep, 0.5
+Chest Press, Rep, 0.6
+Leg Curls, Rep, 0.5
+Back Extensions, Rep, 0.5
+Seated Rows, Rep, 0.7
+Squat Jumps, Rep, 0.6
+Incline Push-ups, Rep, 0.4
+Pike Push-ups, Rep, 0.6
+Squat Hold, Minutes, 3

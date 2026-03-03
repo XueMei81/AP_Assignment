@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.FitnessGoalMainController">
+    <!-- Include the NavBar -->
+    <fx:include source="NavBar.fxml" />
+    <Line endX="518.1666870117188" endY="391.3333435058594" layoutX="105.0" layoutY="111.0" startX="518.1666870117188" startY="-34.166664123535156" style="-fx-stroke-width: 0.5;">
+        <rotationAxis>
+            <Point3D />
+        </rotationAxis>
+    </Line>
+    <Text layoutX="634.0" layoutY="98.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Progress Graph" />
+    <Rectangle arcHeight="30.0" arcWidth="30.0" height="232.0" layoutX="14.0" layoutY="125.0" stroke="BLACK" strokeType="INSIDE" width="178.0" />
+    <Rectangle arcHeight="30.0" arcWidth="30.0" height="232.0" layoutX="282.0" layoutY="124.0" stroke="BLACK" strokeType="INSIDE" width="23.0" />
+    <Rectangle arcHeight="30.0" arcWidth="30.0" height="232.0" layoutX="422.0" layoutY="124.0" stroke="BLACK" strokeType="INSIDE" width="178.0" />
+    <Rectangle arcHeight="30.0" arcWidth="30.0" height="232.0" layoutX="217.0" layoutY="124.0" stroke="BLACK" strokeType="INSIDE" width="178.0" />
+    <Text layoutX="18.0" layoutY="98.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Fitness Goals" />
+    <Text fill="WHITE" layoutX="70.0" layoutY="152.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Weight Goal" />
+    <Text fill="WHITE" layoutX="469.0" layoutY="152.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Calories to Burn" />
+    <Text fill="WHITE" layoutX="269.0" layoutY="151.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Body Fat Goal" />
+    <ImageView fx:id="editweightgoal" fitHeight="17.0" fitWidth="23.0" layoutX="167.0" layoutY="137.0" onMouseClicked="#editWeightGoal" pickOnBounds="true" preserveRatio="true">
+        <image>
+            <Image url="@edit-fitness-goal.png" />
+        </image>
+    </ImageView>
+    <ImageView fx:id="editbodyfatgoal" fitHeight="17.0" fitWidth="23.0" layoutX="370.0" layoutY="137.0" onMouseClicked="#editBodyFatGoal" pickOnBounds="true" preserveRatio="true">
+        <image>
+            <Image url="@edit-fitness-goal.png" />
+        </image>
+    </ImageView>
+    <ImageView fx:id="editcalories" fitHeight="17.0" fitWidth="23.0" layoutX="577.0" layoutY="137.0" onMouseClicked="#editCaloriesGoal" pickOnBounds="true" preserveRatio="true">
+        <image>
+            <Image url="@edit-fitness-goal.png" />
+        </image>
+    </ImageView>
+
+    <Label fx:id="weightgoal" alignment="CENTER" layoutX="48.0" layoutY="164.0" prefHeight="36.0" prefWidth="109.0" textFill="WHITE">
+        <font>
+            <Font size="25.0" />
+        </font></Label>
+    <Label fx:id="currentweight" alignment="CENTER" layoutX="16.0" layoutY="234.0" prefHeight="15.0" prefWidth="178.0" textFill="WHITE">
+        <font>
+            <Font name="Inter Regular" size="12.0" />
+        </font></Label>
+    <Label fx:id="recordedweightLabel" alignment="CENTER" layoutX="18.0" layoutY="262.0" prefHeight="15.0" prefWidth="172.0" textFill="WHITE">
+        <font>
+            <Font name="Inter Regular" size="12.0" />
+        </font></Label>
+    <ProgressBar fx:id="progressbarweight" layoutX="30.0" layoutY="299.0" prefHeight="18.0" prefWidth="145.0" progress="0.0" />
+
+
+    <Label fx:id="bodyfatgoal" alignment="CENTER" layoutX="262.0" layoutY="164.0" prefHeight="30.0" prefWidth="89.0" textFill="WHITE">
+        <font>
+            <Font size="25.0" />
+        </font>
+    </Label>
+    <Label fx:id="currentbodyfat" alignment="CENTER" layoutX="217.0" layoutY="234.0" prefHeight="15.0" prefWidth="178.0" textFill="WHITE">
+        <font>
+            <Font name="Inter Regular" size="12.0" />
+        </font></Label>
+    <Label fx:id="recordedbodyfatLabel" alignment="CENTER" layoutX="217.0" layoutY="262.0" prefHeight="15.0" prefWidth="178.0" textFill="WHITE">
+        <font>
+            <Font name="Inter Regular" size="12.0" />
+        </font></Label>
+    <ProgressBar fx:id="bodyfatprogressbar" layoutX="233.0" layoutY="299.0" prefHeight="18.0" prefWidth="145.0" progress="0.0" />
+
+
+    <Label fx:id="caloriesgoal" alignment="CENTER" layoutX="448.0" layoutY="164.0" prefHeight="30.0" prefWidth="127.0" textFill="WHITE">
+        <font>
+            <Font size="25.0" />
+        </font>
+    </Label>
+    <Label fx:id="recordedcaloriesburnedLabel" alignment="CENTER" layoutX="423.0" layoutY="261.0" prefHeight="17.0" prefWidth="178.0" textFill="WHITE">
+        <font>
+            <Font name="Inter Regular" size="12.0" />
+        </font></Label>
+    <Label fx:id="currentcaloriesburned" alignment="CENTER" layoutX="423.0" layoutY="233.0" prefHeight="17.0" prefWidth="178.0" textFill="WHITE">
+        <font>
+            <Font name="Inter Regular" size="12.0" />
+        </font></Label>
+    <ProgressBar fx:id="caloriesprogressbar" layoutX="440.0" layoutY="296.0" prefHeight="18.0" prefWidth="145.0" progress="0.0" />
+    <Label fx:id="WeightDate" alignment="CENTER" layoutX="14.0" layoutY="326.0" prefHeight="15.0" prefWidth="178.0" textFill="#ecfc64">
+        <font>
+            <Font name="Inter Regular" size="12.0" />
+        </font></Label>
+    <Label fx:id="CaloriesDate" alignment="CENTER" layoutX="425.0" layoutY="326.0" prefHeight="15.0" prefWidth="172.0" textFill="#ecfc64">
+        <font>
+            <Font name="Inter Regular" size="12.0" />
+        </font></Label>
+    <Label fx:id="BodyFatDate" alignment="CENTER" layoutX="216.0" layoutY="326.0" prefHeight="15.0" prefWidth="178.0" textFill="#ecfc64">
+        <font>
+            <Font name="Inter Regular" size="12.0" />
+        </font></Label>
+    <LineChart fx:id="WeightProgress" layoutX="634.0" layoutY="136.0" prefHeight="300.0" prefWidth="263.0" title="Weight Progress">
+        <xAxis>
+            <CategoryAxis label="Date" side="BOTTOM" />
+        </xAxis>
+        <yAxis>
+            <NumberAxis label="Weight (kg)" side="LEFT" />
+        </yAxis>
+    </LineChart>
+    <LineChart fx:id="BodyFatProgress" layoutX="634.0" layoutY="136.0" prefHeight="300.0" prefWidth="263.0" title="Body Fat Progress">
+        <xAxis>
+            <CategoryAxis label="Date" side="BOTTOM" />
+        </xAxis>
+        <yAxis>
+            <NumberAxis label="Body Fat (%)" side="LEFT" />
+        </yAxis>
+    </LineChart>
+    <LineChart fx:id="CaloriesBurnedProgress" layoutX="634.0" layoutY="136.0" prefHeight="300.0" prefWidth="263.0" title="Calories Burned Progress">
+        <xAxis>
+            <CategoryAxis label="Date" side="BOTTOM" />
+        </xAxis>
+        <yAxis>
+            <NumberAxis label="Calories Burned" side="LEFT" />
+        </yAxis>
+    </LineChart>
+    <ComboBox fx:id="PickGraph" layoutX="729.0" layoutY="81.0" prefHeight="25.0" prefWidth="172.0" />
+
+
+    <Rectangle fx:id="Mask" arcHeight="5.0" arcWidth="5.0" fill="#dfe2e58e" height="480.0" layoutX="-14.0" layoutY="49.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="929.0" />
+    <Rectangle fx:id="EditBox" arcHeight="30.0" arcWidth="30.0" fill="#ecfc64" height="214.0" layoutX="202.0" layoutY="193.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="467.0" />
+    <Label fx:id="EditError" layoutX="350.0" layoutY="312.0" text="Value cannot be lesser than 0." textFill="RED" visible="false">
+        <font>
+            <Font name="Inter Regular" size="10.0" />
+        </font>
+    </Label>
+    <Label fx:id="EditLabel" layoutX="219.0" layoutY="204.0">
+        <font>
+            <Font name="Inter Semi Bold" size="14.0" />
+        </font>
+    </Label>
+    <Button fx:id="SavesChanges" layoutX="547.0" layoutY="362.0" mnemonicParsing="false" onAction="#SaveChanges" prefHeight="23.0" prefWidth="109.0" style="-fx-background-color: white;" text="Save Changes" visible="false">
+        <font>
+            <Font name="Inter Regular" size="12.0" />
+        </font>
+    </Button>
+    <TextField fx:id="EditTextField" layoutX="347.0" layoutY="271.0" prefHeight="36.0" prefWidth="149.0" promptText="Enter here" styleClass="ProfileTextField" stylesheets="@styles.css" visible="false">
+        <font>
+            <Font name="Inter Regular" size="12.0" />
+        </font>
+    </TextField>
+    <Label fx:id="UnitLabel" layoutX="512.0" layoutY="278.0">
+        <font>
+            <Font name="Inter Regular" size="18.0" />
+        </font>
+    </Label>
+    <ImageView fx:id="CloseAddnEdit" fitHeight="25.0" fitWidth="27.0" layoutX="634.0" layoutY="201.0" onMouseClicked="#closeEditnAdd" pickOnBounds="true" preserveRatio="true" visible="false">
+        <image>
+            <Image url="@close.png" />
+        </image>
+    </ImageView>
+</AnchorPane>

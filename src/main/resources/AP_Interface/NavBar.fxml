@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="556.0" prefWidth="915.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.NavBarController">
+    <stylesheets>
+        <URL value="@styles.css" />
+    </stylesheets>
+   <children>
+       <!-- Navigation Bar -->
+       <GridPane hgap="10.0" prefHeight="50.0" prefWidth="915.0" style="-fx-background-color: #000000;" styleClass="navbar" vgap="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+           <!-- Set Column Constraints for Equal Widths -->
+           <columnConstraints>
+               <ColumnConstraints percentWidth="25.0" />
+               <ColumnConstraints percentWidth="37.0" />
+               <ColumnConstraints percentWidth="37.0" />
+               <ColumnConstraints percentWidth="37.0" />
+               <ColumnConstraints percentWidth="37.0" />
+               <ColumnConstraints percentWidth="25.0" />
+           </columnConstraints>
+           <children>
+               <!-- Menu Items -->
+               <ImageView fitHeight="49.0" fitWidth="49.0" onMouseClicked="#goToHomePage" GridPane.columnIndex="0" GridPane.halignment="CENTER">
+                   <image>
+                       <Image url="@HomeIcon.png" />
+                   </image>
+               </ImageView>
+               <Label onMouseClicked="#goToFitnessGoal" prefHeight="57.0" prefWidth="43.0" style="-fx-font-size: 16px;" text="Goals" textFill="WHITE" GridPane.columnIndex="1" GridPane.halignment="CENTER">
+                   <font>
+                      <Font name="Inter Regular" size="7.0" />
+                   </font>
+               </Label>
+               <Label onMouseClicked="#goToExerciseLog" prefHeight="20.0" prefWidth="103.0" style="-fx-font-size: 16px;" text="Log Exercise" textFill="WHITE" GridPane.columnIndex="2" GridPane.halignment="CENTER">
+                   <font>
+                      <Font name="Inter Regular" size="7.0" />
+                   </font>
+               </Label>
+               <Label onMouseClicked="#goToStats" style="-fx-font-size: 16px;" text="Stats" textFill="WHITE" GridPane.columnIndex="3" GridPane.halignment="CENTER">
+                   <font>
+                      <Font name="Inter Regular" size="7.0" />
+                   </font>
+               </Label>
+               <Label onMouseClicked="#goToNutrient" style="-fx-font-size: 16px;" text="Nutritions" textFill="WHITE" GridPane.columnIndex="4" GridPane.halignment="CENTER">
+                   <font>
+                      <Font name="Inter Regular" size="7.0" />
+                   </font>
+               </Label>
+               <ImageView fitHeight="44.0" fitWidth="44.0" onMouseClicked="#goToProfile" GridPane.columnIndex="5" GridPane.halignment="CENTER">
+                   <image>
+                       <Image url="@UserIcon.png" />
+                   </image>
+               </ImageView>
+           </children>
+         <rowConstraints>
+            <RowConstraints />
+         </rowConstraints>
+       </GridPane>
+      <Pane layoutY="527.0" prefHeight="40.0" prefWidth="915.0" style="-fx-background-color: black;" />
+   </children>
+</AnchorPane>

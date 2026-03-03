@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: white;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.StatsController">
+    <!-- Include the NavBar -->
+    <fx:include source="NavBar.fxml" />
+
+    <!-- Dropdown for selecting chart -->
+    <ComboBox fx:id="chartSelector" layoutX="543.0" layoutY="63.0" prefHeight="25.0" prefWidth="174.0" style="-fx-background-color: f2ff7f;" />
+    <DatePicker fx:id="startDatePicker" layoutX="726.0" layoutY="63.0" promptText="Start Date" style="-fx-background-color: f2ff7f;" />
+    <DatePicker fx:id="endDatePicker" layoutX="726.0" layoutY="98.0" promptText="End Date" style="-fx-background-color: f2ff7f;" />
+
+    <LineChart fx:id="weightLineChart" layoutX="42.0" layoutY="110.0" prefHeight="413.0" prefWidth="832.0" title="Weight Over Time">
+        <xAxis>
+            <CategoryAxis label="Date" side="BOTTOM" />
+        </xAxis>
+        <yAxis>
+            <NumberAxis label="Weight (kg)" side="LEFT" />
+        </yAxis>
+    </LineChart>
+
+    <LineChart fx:id="bodyFatLineChart" layoutX="42.0" layoutY="110.0" prefHeight="413.0" prefWidth="832.0" title="Body Fat Over Time">
+        <xAxis>
+            <CategoryAxis label="Date" side="BOTTOM" />
+        </xAxis>
+        <yAxis>
+            <NumberAxis label="Body Fat (%)" side="LEFT" />
+        </yAxis>
+    </LineChart>
+    <LineChart fx:id="caloriesLineChart" layoutX="42.0" layoutY="110.0" prefHeight="413.0" prefWidth="832.0" title="Calories Burned Over Time">
+        <xAxis>
+            <CategoryAxis label="Date" side="BOTTOM" />
+        </xAxis>
+        <yAxis>
+            <NumberAxis label="Calories Burned" side="LEFT" />
+        </yAxis>
+    </LineChart>
+    <PieChart fx:id="mealPieChart" layoutX="42.0" layoutY="110.0" prefHeight="413.0" prefWidth="832.0" title="Macronutrients" />
+    <LineChart fx:id="caloriesConsumedLineChart" animated="true" layoutX="42.0" layoutY="110.0" prefHeight="413.0" prefWidth="832.0" title="Calories Consumed Over Time">
+        <xAxis>
+            <CategoryAxis label="Date" />
+        </xAxis>
+        <yAxis>
+            <NumberAxis label="Calories Consumed" />
+        </yAxis>
+    </LineChart>
+
+
+</AnchorPane>

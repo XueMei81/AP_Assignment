@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: white;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.HealthController">
+    <!-- Include the NavBar -->
+    <fx:include source="NavBar.fxml" />
+    <Line endX="-100.0" endY="432.0" fill="#949191" layoutX="283.0" layoutY="80.0" startX="-100.0" startY="-10.0" stroke="#575757" strokeWidth="0.5" />
+    <Label layoutX="20.0" layoutY="106.0" text="User Profile Management">
+        <font>
+            <Font name="Inter Regular" size="12.0" />
+        </font>
+    </Label>
+    <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#ecfc64" height="38.0" layoutY="184.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" width="182.0" />
+    <Label fx:id="PersonalInfoPageLabel" layoutX="20.0" layoutY="157.0" onMouseClicked="#GoToProfileMainPage" text="Personal Info" underline="true">
+        <font>
+            <Font name="Inter Regular" size="12.0" />
+        </font>
+    </Label>
+    <Label fx:id="HealthnFitnessPageLabel" layoutX="20.0" layoutY="195.0" text="Health &amp; Fitness Info" underline="true">
+        <font>
+            <Font name="Inter Regular" size="12.0" />
+        </font>
+    </Label>
+    <Label fx:id="ContactUsLabel" layoutX="20.0" layoutY="230.0" onMouseClicked="#GoToContactMePage" text="Contact Us" underline="true">
+        <font>
+            <Font name="Inter Regular" size="12.0" />
+        </font>
+    </Label>
+    <Label layoutX="216.0" layoutY="105.0" text="Health &amp; Fitness Info">
+        <font>
+            <Font name="Inter Regular" size="12.0" />
+        </font>
+    </Label>
+    <Label layoutX="217.0" layoutY="147.0" text="Height (cm)">
+        <font>
+            <Font name="Inter Regular" size="12.0" />
+        </font>
+    </Label>
+    <TextField fx:id="HeightField" layoutX="216.0" layoutY="167.0" prefHeight="30.0" prefWidth="287.0" promptText="Enter your height (cm)" styleClass="ProfileTextField" stylesheets="@styles.css">
+        <font>
+            <Font name="Inter Regular" size="12.0" />
+        </font>
+    </TextField>
+    <Label layoutX="577.0" layoutY="147.0" text="Weight (kg)">
+        <font>
+            <Font name="Inter Regular" size="12.0" />
+        </font>
+    </Label>
+    <TextField fx:id="WeightField" layoutX="573.0" layoutY="167.0" prefHeight="30.0" prefWidth="287.0" promptText="Enter your weight (kg)" styleClass="ProfileTextField" stylesheets="@styles.css">
+        <font>
+            <Font name="Inter Regular" size="12.0" />
+        </font>
+    </TextField>
+   <Label fx:id="HeightInvalidLabel" layoutX="217.0" layoutY="202.0" text="Height cannot be less than 0. Please try again." textFill="RED" visible="false">
+      <font>
+         <Font name="Inter Regular" size="10.0" />
+      </font>
+   </Label>
+    <Label fx:id="WeightInvalidLabel" layoutX="573.0" layoutY="202.0" text="Weight cannot be less than 0. Please try again." textFill="RED" visible="false">
+        <font>
+            <Font name="Inter Regular" size="10.0" />
+        </font>
+    </Label>
+    <Label fx:id="UpdatedDateLabel" layoutX="195.0" layoutY="482.0" textFill="RED">
+        <font>
+            <Font name="Inter Regular" size="12.0" />
+        </font>
+    </Label>
+    <Button fx:id="SaveChangesBtn" layoutX="735.0" layoutY="469.0" mnemonicParsing="false" onAction="#SaveLatestChanges" prefHeight="30.0" prefWidth="124.0" styleClass="StartBtn" stylesheets="@styles.css" text="Save Changes">
+        <font>
+            <Font name="Inter Regular" size="12.0" />
+        </font>
+    </Button>
+    <Rectangle fx:id="Mask" arcHeight="5.0" arcWidth="5.0" fill="#dfe2e58e" height="480.0" layoutX="-14.0" layoutY="49.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" width="929.0" />
+    <Rectangle fx:id="FailBox" arcHeight="30.0" arcWidth="30.0" fill="RED" height="214.0" layoutX="202.0" layoutY="193.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" width="467.0" />
+    <Label fx:id="FailLabel" layoutX="303.0" layoutY="272.0" text="Please complete your profile." textFill="WHITE">
+        <font>
+            <Font name="Inter Semi Bold" size="19.0" />
+        </font>
+    </Label>
+    <Button fx:id="FailButton" layoutX="611.0" layoutY="362.0" mnemonicParsing="false" onAction="#GoToProfile" prefHeight="23.0" prefWidth="45.0" style="-fx-background-color: white;" text="Ok">
+        <font>
+            <Font name="Inter Regular" size="12.0" />
+        </font>
+    </Button>
+
+</AnchorPane>

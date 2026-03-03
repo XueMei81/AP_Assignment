@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="556.0" prefWidth="915.0" styleClass="anchorpaneLogin" stylesheets="@styles.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.LoginController">
+     <Pane prefHeight="50.0" prefWidth="915.0" style="-fx-background-color: black;" />
+     <Pane layoutY="527.0" prefHeight="40.0" prefWidth="915.0" style="-fx-background-color: black;" />
+   <Rectangle arcHeight="30.0" arcWidth="30.0" fill="#f2ff7f" height="379.0" layoutX="70.0" layoutY="94.0" stroke="BLACK" strokeLineCap="ROUND" strokeLineJoin="ROUND" strokeType="INSIDE" strokeWidth="0.0" width="456.0" />
+   <Label layoutX="116.0" layoutY="159.0" text="Welcome Back !">
+      <font>
+         <Font name="Inter Semi Bold" size="29.0" />
+      </font>
+   </Label>
+   <Label layoutX="116.0" layoutY="202.0" text="Hey, there! Ready to jump back in?">
+      <font>
+         <Font name="Inter Regular" size="12.0" />
+      </font>
+   </Label>
+   <Circle fill="WHITE" layoutX="136.0" layoutY="264.0" radius="20.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+   <Circle fill="WHITE" layoutX="136.0" layoutY="329.0" radius="20.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+   <PasswordField fx:id="passwordField" layoutX="165.0" layoutY="309.0" prefHeight="40.0" prefWidth="270.0" promptText="Password" styleClass="LoginText" stylesheets="@styles.css" />
+   <TextField fx:id="email" layoutX="165.0" layoutY="244.0" prefHeight="40.0" prefWidth="270.0" promptText="Email" styleClass="LoginText" stylesheets="@styles.css">
+      <font>
+         <Font name="Inter Regular" size="12.0" />
+      </font>
+   </TextField>
+   <ImageView fitHeight="25.0" fitWidth="25.0" layoutX="124.0" layoutY="252.0" pickOnBounds="true" preserveRatio="true">
+      <image>
+         <Image url="@email.png" />
+      </image>
+   </ImageView>
+   <ImageView fitHeight="25.0" fitWidth="40.0" layoutX="124.0" layoutY="317.0" pickOnBounds="true" preserveRatio="true">
+      <image>
+         <Image url="@key.png" />
+      </image>
+   </ImageView>
+   <Circle fill="#f6f8fb" layoutX="104.0" layoutY="130.0" onMouseClicked="#BackToHomePage" radius="20.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+   <ImageView fitHeight="25.0" fitWidth="33.0" layoutX="92.0" layoutY="117.0" onMouseClicked="#BackToHomePage" pickOnBounds="true" preserveRatio="true">
+      <image>
+         <Image url="@arrow.png" />
+      </image>
+   </ImageView>
+   <Label layoutX="119.0" layoutY="406.0" text="Don't have an account? " />
+   <Hyperlink fx:id="toSignUp" layoutX="246.0" layoutY="403.0" onAction="#setToSignUp" text="Create one now" />
+   <Button fx:id="LoginBtn" layoutX="371.0" layoutY="397.0" mnemonicParsing="false" onAction="#onClickLoginBtn" prefHeight="35.0" prefWidth="127.0" styleClass="LoginBtn" stylesheets="@styles.css" text="Log in" AnchorPane.leftAnchor="371.0">
+      <opaqueInsets>
+         <Insets />
+      </opaqueInsets>
+      <padding>
+         <Insets left="30.0" />
+      </padding>
+      <font>
+         <Font name="Inter Regular" size="12.0" />
+      </font></Button>
+   <Circle fill="#f2ff7f" layoutX="471.0" layoutY="415.0" radius="13.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+   <ImageView fitHeight="17.0" fitWidth="25.0" layoutX="463.0" layoutY="407.0" pickOnBounds="true" preserveRatio="true">
+      <image>
+         <Image url="@next.png" />
+      </image>
+   </ImageView>
+   <Label fx:id="NotMatch" layoutX="165.0" layoutY="358.0" text="Email &amp; Password not match. Please try again." textFill="RED" visible="false">
+      <font>
+         <Font name="Inter Regular" size="10.0" />
+      </font>
+   </Label>
+   <Rectangle fx:id="Mask" arcHeight="5.0" arcWidth="5.0" fill="#dfe2e58e" height="480.0" layoutX="-14.0" layoutY="49.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="929.0" />
+   <Rectangle fx:id="OTPBox" arcHeight="30.0" arcWidth="30.0" fill="#f2ff7f" height="214.0" layoutX="202.0" layoutY="193.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="467.0" />
+   <Label fx:id="OTPLabel" layoutX="313.0" layoutY="240.0" text="Please enter the otp code :" visible="false">
+      <font>
+         <Font name="Inter Semi Bold" size="19.0" />
+      </font>
+   </Label>
+   <TextField fx:id="OtpField" alignment="CENTER" layoutX="311.0" layoutY="288.0" prefHeight="24.0" prefWidth="246.0" promptText="6-digit OTP code" styleClass="LoginText" stylesheets="@styles.css" visible="false">
+      <font>
+         <Font name="Inter Regular" size="12.0" />
+      </font></TextField>
+   <Button fx:id="VerifyOtp" alignment="CENTER" layoutX="385.0" layoutY="354.0" mnemonicParsing="false" onAction="#VerifyOTPTrue" prefHeight="23.0" prefWidth="102.0" style="-fx-background-color: white;" text="Verify" visible="false">
+      <font>
+         <Font name="Inter Regular" size="12.0" />
+      </font>
+   </Button>
+   <Label fx:id="FailOTPLabel" layoutX="314.0" layoutY="313.0" text="OTP not match. Please try again" textFill="RED" visible="false">
+      <font>
+         <Font name="Inter Regular" size="10.0" />
+      </font>
+   </Label>
+   <ImageView fx:id="CloseOTP" fitHeight="25.0" fitWidth="27.0" layoutX="633.0" layoutY="197.0" onMouseClicked="#closeOTPField" pickOnBounds="true" preserveRatio="true" visible="false">
+      <image>
+         <Image url="@close.png" />
+      </image>
+   </ImageView>
+
+</AnchorPane>
